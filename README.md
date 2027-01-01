@@ -16,6 +16,7 @@
 | اپلیکیشن | نسخه | معماری | حجم | وضعیت | دانلود مستقیم |
 |---|---|---|---|---|---|
 | SmartMeasure | 0.032 | ARM64 | 210 MiB | Debug / آزمایشی | [![Download APK](https://img.shields.io/badge/Download-APK-176B58?logo=android&logoColor=white)](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/download/smartmeasure-v0.032/SmartMeasure_0.032_ARM64_Debug.apk) |
+| نمازک (Namazak) | 0.6.6 | — | 222 MiB | Preview / پیش‌نمایش | [![Download APK](https://img.shields.io/badge/Download-APK-176B58?logo=android&logoColor=white)](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/download/namazak-v0.6.6-preview/Namazak-v0.6.6-preview.apk) |
 
 ### SmartMeasure
 
@@ -23,6 +24,13 @@
 
 - [جزئیات نسخه و SHA-256](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/tag/smartmeasure-v0.032)
 - فایل اصلی بدون تغییر منتشر شده است. نسخه Debug برای آزمایش است.
+
+### نمازک | Namazak
+
+اپلیکیشن آموزش نماز با قابلیت تشخیص حرکات مبتنی بر هوش مصنوعی.
+
+- [جزئیات نسخه و SHA-256](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/tag/namazak-v0.6.6-preview)
+- نسخه پیش‌نمایش برای آزمایش؛ معماری دستگاه باید با APK سازگار باشد.
 
 ### نصب
 
