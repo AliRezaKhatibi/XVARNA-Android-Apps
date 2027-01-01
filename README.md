@@ -19,12 +19,27 @@
 | نمازک (Namazak) | 0.6.6 | — | 222 MiB | Preview / پیش‌نمایش | [![Download APK](https://img.shields.io/badge/Download-APK-176B58?logo=android&logoColor=white)](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/download/namazak-v0.6.6-preview/Namazak-v0.6.6-preview.apk) |
 | کاروارنا (Carvarna) | 0.1.7 | ARM64 / ARMv7 / x86 / x86_64 | 251 MiB | منتشر شده | [![Download APK](https://img.shields.io/badge/Download-APK-176B58?logo=android&logoColor=white)](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/download/carvarna-v0.1.7/Carvarna_0.1.7.apk) |
 
-### SmartMeasure
+### SmartMeasure | اسمارت مژر
 
-ابزار اندازه‌گیری مبتنی بر واقعیت افزوده (AR).
+ابزار اندازه‌گیری با تصویر و واقعیت افزوده، تحلیل تصویر مبتنی بر هوش مصنوعی، ابزارهای فضایی و مدیریت پروژه.
 
-- [جزئیات نسخه و SHA-256](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/tag/smartmeasure-v0.032)
-- فایل اصلی بدون تغییر منتشر شده است. نسخه Debug برای آزمایش است.
+**[معرفی کامل، قابلیت‌ها و راهنمای اسمارت مژر](apps/smartmeasure/README.md)** · [دانلود مستقیم APK](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/download/smartmeasure-v0.032/SmartMeasure_0.032_ARM64_Debug.apk)
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="apps/smartmeasure/screenshots/onboarding.webp"><img src="apps/smartmeasure/screenshots/onboarding.webp" alt="Welcome & language" width="225"></a><br><strong>معرفی و انتخاب زبان</strong><br>Welcome & language</td>
+<td align="center" width="33%"><a href="apps/smartmeasure/screenshots/home.webp"><img src="apps/smartmeasure/screenshots/home.webp" alt="Home & favorite tools" width="225"></a><br><strong>خانه و ابزارهای محبوب</strong><br>Home & favorite tools</td>
+<td align="center" width="33%"><a href="apps/smartmeasure/screenshots/navigation.webp"><img src="apps/smartmeasure/screenshots/navigation.webp" alt="Tool navigation" width="225"></a><br><strong>منوی ابزارهای تخصصی</strong><br>Tool navigation</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="apps/smartmeasure/screenshots/ai-studio.webp"><img src="apps/smartmeasure/screenshots/ai-studio.webp" alt="AI studio" width="225"></a><br><strong>استودیوی هوش مصنوعی</strong><br>AI studio</td>
+<td align="center" width="33%"><a href="apps/smartmeasure/screenshots/ar-measurement.webp"><img src="apps/smartmeasure/screenshots/ar-measurement.webp" alt="Spatial AR measurement" width="225"></a><br><strong>اندازه‌گیری فضایی AR</strong><br>Spatial AR measurement</td>
+<td align="center" width="33%"><a href="apps/smartmeasure/screenshots/smart-camera.webp"><img src="apps/smartmeasure/screenshots/smart-camera.webp" alt="Smart camera & reference" width="225"></a><br><strong>دوربین هوشمند و ثبت مرجع</strong><br>Smart camera & reference</td>
+</tr>
+</table>
 
 ### نمازک | Namazak
 
