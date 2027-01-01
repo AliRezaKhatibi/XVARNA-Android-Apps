@@ -43,10 +43,25 @@
 
 ### نمازک | Namazak
 
-اپلیکیشن آموزش نماز با قابلیت تشخیص حرکات مبتنی بر هوش مصنوعی.
+اپلیکیشن آموزش نماز ویژه کودکان و خانواده‌ها با درس‌های تعاملی، راهنمای صوتی، بازی‌های آموزشی و استودیوی تمرین زنده مبتنی بر دوربین.
 
-- [جزئیات نسخه و SHA-256](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/tag/namazak-v0.6.6-preview)
-- نسخه پیش‌نمایش برای آزمایش؛ معماری دستگاه باید با APK سازگار باشد.
+**[معرفی کامل، قابلیت‌ها و راهنمای نمازک](apps/namazak/README.md)** · [دانلود مستقیم APK](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/download/namazak-v0.6.6-preview/Namazak-v0.6.6-preview.apk)
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="apps/namazak/screenshots/onboarding.webp"><img src="apps/namazak/screenshots/onboarding.webp" alt="Welcome & onboarding" width="225"></a><br><strong>معرفی و شروع یادگیری</strong><br>Welcome & onboarding</td>
+<td align="center" width="33%"><a href="apps/namazak/screenshots/home.webp"><img src="apps/namazak/screenshots/home.webp" alt="Home & guided practice" width="225"></a><br><strong>خانه و تمرین هدایت‌شده</strong><br>Home & guided practice</td>
+<td align="center" width="33%"><a href="apps/namazak/screenshots/lessons.webp"><img src="apps/namazak/screenshots/lessons.webp" alt="Step-by-step lessons" width="225"></a><br><strong>درس‌های مرحله‌به‌مرحله</strong><br>Step-by-step lessons</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="apps/namazak/screenshots/daily-prayers.webp"><img src="apps/namazak/screenshots/daily-prayers.webp" alt="Five daily prayers" width="225"></a><br><strong>پنج نماز روزانه</strong><br>Five daily prayers</td>
+<td align="center" width="33%"><a href="apps/namazak/screenshots/activities.webp"><img src="apps/namazak/screenshots/activities.webp" alt="Learning activities" width="225"></a><br><strong>مرکز فعالیت‌های آموزشی</strong><br>Learning activities</td>
+<td align="center" width="33%"><a href="apps/namazak/screenshots/live-studio.webp"><img src="apps/namazak/screenshots/live-studio.webp" alt="Live practice studio" width="225"></a><br><strong>استودیوی زنده تمرین</strong><br>Live practice studio</td>
+</tr>
+</table>
 
 ### کاروارنا | Carvarna
 
