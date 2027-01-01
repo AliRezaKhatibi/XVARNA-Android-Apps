@@ -1,2 +1,33 @@
-# XVARNA-Android-Apps
-Official XVARNA Android app downloads — APK releases, versions and direct download links.
+<div align="center">
+
+# XVARNA · Android Apps
+
+**مرکز دانلود اپلیکیشن‌های اندرویدی هوش وارنا**
+
+[![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases)
+[![Releases](https://img.shields.io/badge/Downloads-GitHub_Releases-176B58?logo=github)](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases)
+
+[وب‌سایت XVARNA](https://xvarna.ir) · [همه نسخه‌ها](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases)
+
+</div>
+
+## اپلیکیشن‌ها | Apps
+
+| اپلیکیشن | نسخه | معماری | حجم | وضعیت | دانلود مستقیم |
+|---|---|---|---|---|---|
+| SmartMeasure | 0.032 | ARM64 | 210 MiB | Debug / آزمایشی | [![Download APK](https://img.shields.io/badge/Download-APK-176B58?logo=android&logoColor=white)](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/download/smartmeasure-v0.032/SmartMeasure_0.032_ARM64_Debug.apk) |
+
+### SmartMeasure
+
+ابزار اندازه‌گیری مبتنی بر واقعیت افزوده (AR).
+
+- [جزئیات نسخه و SHA-256](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/tag/smartmeasure-v0.032)
+- فایل اصلی بدون تغییر منتشر شده است. نسخه Debug برای آزمایش است.
+
+### نصب
+
+فایل APK مناسب معماری گوشی خود را دانلود کنید و آن را از یک منبع مورد اعتماد نصب کنید. سازگاری و عملکرد نسخه‌های آزمایشی روی همه دستگاه‌ها تضمین نشده است.
+
+---
+
+This repository is a public distribution hub for XVARNA Android APK files. New applications and versions will have separate releases and direct download links. Application source code is not included here.
