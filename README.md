@@ -17,6 +17,7 @@
 |---|---|---|---|---|---|
 | SmartMeasure | 0.032 | ARM64 | 210 MiB | Debug / آزمایشی | [![Download APK](https://img.shields.io/badge/Download-APK-176B58?logo=android&logoColor=white)](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/download/smartmeasure-v0.032/SmartMeasure_0.032_ARM64_Debug.apk) |
 | نمازک (Namazak) | 0.6.6 | — | 222 MiB | Preview / پیش‌نمایش | [![Download APK](https://img.shields.io/badge/Download-APK-176B58?logo=android&logoColor=white)](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/download/namazak-v0.6.6-preview/Namazak-v0.6.6-preview.apk) |
+| کاروارنا (Carvarna) | 0.1.7 | ARM64 / ARMv7 / x86 / x86_64 | 251 MiB | منتشر شده | [![Download APK](https://img.shields.io/badge/Download-APK-176B58?logo=android&logoColor=white)](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/download/carvarna-v0.1.7/Carvarna_0.1.7.apk) |
 
 ### SmartMeasure
 
@@ -31,6 +32,13 @@
 
 - [جزئیات نسخه و SHA-256](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/tag/namazak-v0.6.6-preview)
 - نسخه پیش‌نمایش برای آزمایش؛ معماری دستگاه باید با APK سازگار باشد.
+
+### کاروارنا | Carvarna
+
+اپلیکیشن اندرویدی هوش وارنا.
+
+- [جزئیات نسخه و SHA-256](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps/releases/tag/carvarna-v0.1.7)
+- فایل اصلی بدون تغییر منتشر شده است؛ سازگاری عملی دستگاه‌ها بررسی نشده است.
 
 ### نصب
 
